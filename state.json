@@ -17,7 +17,7 @@
  },
  "13210254": {
   "slug": "machinekamerplein-32-113",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13220749": {
   "slug": "machinekamerplein-32-310",
@@ -145,6 +145,10 @@
  },
  "13385752": {
   "slug": "heiman-dullaertplein-137",
+  "stage": "available"
+ },
+ "13386057": {
+  "slug": "bodestraat-439",
   "stage": "available"
  }
 }
