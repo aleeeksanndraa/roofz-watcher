@@ -33,19 +33,19 @@
  },
  "13284915": {
   "slug": "machinekamerplein-32-301",
-  "stage": "available"
+  "stage": "option"
  },
  "13351940": {
   "slug": "spaklerweg-14-d-2",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352856": {
   "slug": "bodestraat-213",
-  "stage": "available"
+  "stage": "option"
  },
  "13352857": {
   "slug": "bodestraat-339",
-  "stage": "available"
+  "stage": "option"
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
@@ -105,6 +105,10 @@
  },
  "13383215": {
   "slug": "nieuwe-osdorpergracht-364-c",
-  "stage": "option"
+  "stage": "occupied"
+ },
+ "13384434": {
+  "slug": "spaklerweg-14-d-1",
+  "stage": "available"
  }
 }
