@@ -49,7 +49,7 @@
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
-  "stage": "available"
+  "stage": "option"
  },
  "13352860": {
   "slug": "panamalaan-341",
@@ -109,6 +109,10 @@
  },
  "13384434": {
   "slug": "spaklerweg-14-d-1",
+  "stage": "available"
+ },
+ "13384740": {
+  "slug": "bodestraat-289",
   "stage": "available"
  }
 }
