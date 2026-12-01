@@ -15,10 +15,6 @@
   "slug": "westzeedijk-501-e",
   "stage": "available"
  },
- "13210254": {
-  "slug": "machinekamerplein-32-113",
-  "stage": "occupied"
- },
  "13220749": {
   "slug": "machinekamerplein-32-310",
   "stage": "available"
@@ -29,7 +25,7 @@
  },
  "13239057": {
   "slug": "machinekamerplein-32-305",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13284915": {
   "slug": "machinekamerplein-32-301",
@@ -157,6 +153,46 @@
  },
  "13388643": {
   "slug": "schipluidenlaan-756",
+  "stage": "available"
+ },
+ "13389258": {
+  "slug": "machinekamerplein-32-043",
+  "stage": "available"
+ },
+ "13389259": {
+  "slug": "machinekamerplein-32-121",
+  "stage": "available"
+ },
+ "13389260": {
+  "slug": "machinekamerplein-32-256",
+  "stage": "available"
+ },
+ "13389261": {
+  "slug": "machinekamerplein-32-255",
+  "stage": "available"
+ },
+ "13389262": {
+  "slug": "machinekamerplein-32-031",
+  "stage": "available"
+ },
+ "13389263": {
+  "slug": "machinekamerplein-32-124",
+  "stage": "available"
+ },
+ "13389264": {
+  "slug": "heiman-dullaertplein-156",
+  "stage": "available"
+ },
+ "13389265": {
+  "slug": "machinekamerplein-32-082",
+  "stage": "available"
+ },
+ "13389266": {
+  "slug": "machinekamerplein-32-285",
+  "stage": "available"
+ },
+ "13389267": {
+  "slug": "machinekamerplein-32-014",
   "stage": "available"
  }
 }
