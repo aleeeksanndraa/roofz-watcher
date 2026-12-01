@@ -97,7 +97,7 @@
  },
  "13384434": {
   "slug": "spaklerweg-14-d-1",
-  "stage": "available"
+  "stage": "option"
  },
  "13384740": {
   "slug": "bodestraat-289",
@@ -117,11 +117,11 @@
  },
  "13385441": {
   "slug": "duboisdomein-50-c103",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13385442": {
   "slug": "duboisdomein-50-d08",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13385749": {
   "slug": "westzeedijk-501-h",
@@ -137,7 +137,7 @@
  },
  "13385752": {
   "slug": "heiman-dullaertplein-137",
-  "stage": "available"
+  "stage": "option"
  },
  "13386057": {
   "slug": "bodestraat-439",
