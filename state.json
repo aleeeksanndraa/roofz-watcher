@@ -97,7 +97,7 @@
  },
  "13384434": {
   "slug": "spaklerweg-14-d-1",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13384740": {
   "slug": "bodestraat-289",
@@ -109,7 +109,7 @@
  },
  "13385439": {
   "slug": "duboisdomein-50-b25",
-  "stage": "available"
+  "stage": "option"
  },
  "13385440": {
   "slug": "philitelaan-67-11",
@@ -133,11 +133,11 @@
  },
  "13385751": {
   "slug": "heiman-dullaertplein-142",
-  "stage": "available"
+  "stage": "option"
  },
  "13385752": {
   "slug": "heiman-dullaertplein-137",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13386057": {
   "slug": "bodestraat-439",
@@ -177,7 +177,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "available"
+  "stage": "option"
  },
  "13389265": {
   "slug": "machinekamerplein-32-082",
