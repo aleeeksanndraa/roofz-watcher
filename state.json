@@ -33,7 +33,7 @@
  },
  "13352856": {
   "slug": "bodestraat-213",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352857": {
   "slug": "bodestraat-339",
@@ -137,10 +137,6 @@
  },
  "13385752": {
   "slug": "heiman-dullaertplein-137",
-  "stage": "occupied"
- },
- "13386057": {
-  "slug": "bodestraat-439",
   "stage": "occupied"
  },
  "13386361": {
