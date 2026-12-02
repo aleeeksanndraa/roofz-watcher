@@ -109,7 +109,7 @@
  },
  "13385439": {
   "slug": "duboisdomein-50-b25",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13385440": {
   "slug": "philitelaan-67-11",
@@ -205,6 +205,10 @@
  },
  "13393223": {
   "slug": "schipluidenlaan-634",
+  "stage": "available"
+ },
+ "13394137": {
+  "slug": "duboisdomein-50-b64",
   "stage": "available"
  }
 }
