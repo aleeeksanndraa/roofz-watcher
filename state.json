@@ -133,7 +133,7 @@
  },
  "13385751": {
   "slug": "heiman-dullaertplein-142",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13385752": {
   "slug": "heiman-dullaertplein-137",
@@ -201,6 +201,10 @@
  },
  "13392915": {
   "slug": "schipluidenlaan-690",
+  "stage": "available"
+ },
+ "13393223": {
+  "slug": "schipluidenlaan-634",
   "stage": "available"
  }
 }
