@@ -205,6 +205,10 @@
  },
  "13394137": {
   "slug": "duboisdomein-50-b64",
-  "stage": "option"
+  "stage": "occupied"
+ },
+ "13398082": {
+  "slug": "philitelaan-67-30",
+  "stage": "available"
  }
 }
