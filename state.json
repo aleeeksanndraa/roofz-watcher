@@ -17,7 +17,7 @@
  },
  "13220749": {
   "slug": "machinekamerplein-32-310",
-  "stage": "available"
+  "stage": "option"
  },
  "13235710": {
   "slug": "westzeedijk-507-c",
@@ -29,7 +29,7 @@
  },
  "13284915": {
   "slug": "machinekamerplein-32-301",
-  "stage": "available"
+  "stage": "option"
  },
  "13352856": {
   "slug": "bodestraat-213",
@@ -37,7 +37,7 @@
  },
  "13352857": {
   "slug": "bodestraat-339",
-  "stage": "occupied"
+  "stage": "available"
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
@@ -101,7 +101,7 @@
  },
  "13385046": {
   "slug": "bodestraat-369",
-  "stage": "available"
+  "stage": "option"
  },
  "13385439": {
   "slug": "duboisdomein-50-b25",
@@ -201,6 +201,6 @@
  },
  "13398083": {
   "slug": "philitelaan-67-138",
-  "stage": "available"
+  "stage": "option"
  }
 }
