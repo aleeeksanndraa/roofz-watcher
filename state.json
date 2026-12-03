@@ -95,10 +95,6 @@
   "slug": "machinekamerplein-32-100",
   "stage": "available"
  },
- "13384434": {
-  "slug": "spaklerweg-14-d-1",
-  "stage": "occupied"
- },
  "13384740": {
   "slug": "bodestraat-289",
   "stage": "available"
@@ -114,14 +110,6 @@
  "13385440": {
   "slug": "philitelaan-67-11",
   "stage": "available"
- },
- "13385441": {
-  "slug": "duboisdomein-50-c103",
-  "stage": "occupied"
- },
- "13385442": {
-  "slug": "duboisdomein-50-d08",
-  "stage": "occupied"
  },
  "13385749": {
   "slug": "westzeedijk-501-h",
