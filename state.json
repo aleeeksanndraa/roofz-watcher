@@ -45,7 +45,7 @@
  },
  "13352860": {
   "slug": "panamalaan-341",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352861": {
   "slug": "panamalaan-179",
@@ -81,7 +81,7 @@
  },
  "13370379": {
   "slug": "brede-hilledijk-106-a",
-  "stage": "available"
+  "stage": "option"
  },
  "13371898": {
   "slug": "machinekamerplein-32-211",
@@ -202,5 +202,17 @@
  "13398083": {
   "slug": "philitelaan-67-138",
   "stage": "option"
+ },
+ "13398995": {
+  "slug": "brede-hilledijk-124-j",
+  "stage": "available"
+ },
+ "13398996": {
+  "slug": "brede-hilledijk-146-l",
+  "stage": "available"
+ },
+ "13398997": {
+  "slug": "bodestraat-305",
+  "stage": "available"
  }
 }
