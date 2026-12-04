@@ -61,7 +61,7 @@
  },
  "13358717": {
   "slug": "philitelaan-67-199",
-  "stage": "option"
+  "stage": "available"
  },
  "13360941": {
   "slug": "panamalaan-497",
@@ -109,7 +109,7 @@
  },
  "13385440": {
   "slug": "philitelaan-67-11",
-  "stage": "available"
+  "stage": "option"
  },
  "13385749": {
   "slug": "westzeedijk-501-h",
@@ -121,10 +121,6 @@
  },
  "13385751": {
   "slug": "heiman-dullaertplein-142",
-  "stage": "occupied"
- },
- "13385752": {
-  "slug": "heiman-dullaertplein-137",
   "stage": "occupied"
  },
  "13386361": {
