@@ -13,7 +13,7 @@
  },
  "13117165": {
   "slug": "westzeedijk-501-e",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13220749": {
   "slug": "machinekamerplein-32-310",
@@ -30,10 +30,6 @@
  "13284915": {
   "slug": "machinekamerplein-32-301",
   "stage": "option"
- },
- "13352856": {
-  "slug": "bodestraat-213",
-  "stage": "occupied"
  },
  "13352857": {
   "slug": "bodestraat-339",
@@ -53,7 +49,7 @@
  },
  "13355375": {
   "slug": "spaklerweg-14-f-4",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13358716": {
   "slug": "philitelaan-67-29",
@@ -97,7 +93,7 @@
  },
  "13384740": {
   "slug": "bodestraat-289",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13385046": {
   "slug": "bodestraat-369",
@@ -114,14 +110,6 @@
  "13385749": {
   "slug": "westzeedijk-501-h",
   "stage": "available"
- },
- "13385750": {
-  "slug": "heiman-dullaertplein-130",
-  "stage": "available"
- },
- "13385751": {
-  "slug": "heiman-dullaertplein-142",
-  "stage": "occupied"
  },
  "13386361": {
   "slug": "panamalaan-183",
@@ -157,7 +145,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "occupied"
+  "stage": "available"
  },
  "13389265": {
   "slug": "machinekamerplein-32-082",
@@ -173,7 +161,7 @@
  },
  "13390786": {
   "slug": "bodestraat-499",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13392914": {
   "slug": "schipluidenlaan-688",
