@@ -29,7 +29,7 @@
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352860": {
   "slug": "panamalaan-341",
@@ -86,10 +86,6 @@
  "13385046": {
   "slug": "bodestraat-369",
   "stage": "available"
- },
- "13385439": {
-  "slug": "duboisdomein-50-b25",
-  "stage": "occupied"
  },
  "13385440": {
   "slug": "philitelaan-67-11",
@@ -163,10 +159,6 @@
   "slug": "schipluidenlaan-634",
   "stage": "option"
  },
- "13394137": {
-  "slug": "duboisdomein-50-b64",
-  "stage": "occupied"
- },
  "13398082": {
   "slug": "philitelaan-67-30",
   "stage": "available"
@@ -198,5 +190,17 @@
  "13403643": {
   "slug": "nieuwe-osdorpergracht-390-u",
   "stage": "option"
+ },
+ "13417031": {
+  "slug": "duboisdomein-50-e79",
+  "stage": "available"
+ },
+ "13417032": {
+  "slug": "duboisdomein-50-b05",
+  "stage": "available"
+ },
+ "13417033": {
+  "slug": "duboisdomein-50-a41",
+  "stage": "available"
  }
 }
