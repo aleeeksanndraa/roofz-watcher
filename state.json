@@ -97,11 +97,11 @@
  },
  "13389258": {
   "slug": "machinekamerplein-32-043",
-  "stage": "option"
+  "stage": "available"
  },
  "13389259": {
   "slug": "machinekamerplein-32-121",
-  "stage": "option"
+  "stage": "available"
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
@@ -129,7 +129,7 @@
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389267": {
   "slug": "machinekamerplein-32-014",
@@ -185,7 +185,7 @@
  },
  "13417033": {
   "slug": "duboisdomein-50-a41",
-  "stage": "available"
+  "stage": "option"
  },
  "13417643": {
   "slug": "schipluidenlaan-638",
