@@ -57,15 +57,15 @@
  },
  "13370377": {
   "slug": "brede-hilledijk-102-r",
-  "stage": "available"
+  "stage": "option"
  },
  "13370378": {
   "slug": "brede-hilledijk-150-d",
-  "stage": "available"
+  "stage": "option"
  },
  "13370379": {
   "slug": "brede-hilledijk-106-a",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13371898": {
   "slug": "machinekamerplein-32-211",
@@ -82,10 +82,6 @@
  "13385046": {
   "slug": "bodestraat-369",
   "stage": "available"
- },
- "13385440": {
-  "slug": "philitelaan-67-11",
-  "stage": "occupied"
  },
  "13385749": {
   "slug": "westzeedijk-501-h",
@@ -105,7 +101,7 @@
  },
  "13389259": {
   "slug": "machinekamerplein-32-121",
-  "stage": "available"
+  "stage": "option"
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
@@ -125,7 +121,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "available"
+  "stage": "option"
  },
  "13389265": {
   "slug": "machinekamerplein-32-082",
@@ -133,7 +129,7 @@
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
-  "stage": "available"
+  "stage": "option"
  },
  "13389267": {
   "slug": "machinekamerplein-32-014",
@@ -153,11 +149,7 @@
  },
  "13398082": {
   "slug": "philitelaan-67-30",
-  "stage": "available"
- },
- "13398083": {
-  "slug": "philitelaan-67-138",
-  "stage": "occupied"
+  "stage": "option"
  },
  "13398995": {
   "slug": "brede-hilledijk-124-j",
@@ -181,7 +173,7 @@
  },
  "13403643": {
   "slug": "nieuwe-osdorpergracht-390-u",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13417031": {
   "slug": "duboisdomein-50-e79",
@@ -197,6 +189,10 @@
  },
  "13417643": {
   "slug": "schipluidenlaan-638",
+  "stage": "available"
+ },
+ "13417948": {
+  "slug": "machinekamerplein-32-072",
   "stage": "available"
  }
 }
