@@ -79,10 +79,6 @@
   "slug": "machinekamerplein-32-100",
   "stage": "available"
  },
- "13384740": {
-  "slug": "bodestraat-289",
-  "stage": "occupied"
- },
  "13385046": {
   "slug": "bodestraat-369",
   "stage": "available"
@@ -143,10 +139,6 @@
   "slug": "machinekamerplein-32-014",
   "stage": "occupied"
  },
- "13390786": {
-  "slug": "bodestraat-499",
-  "stage": "occupied"
- },
  "13392914": {
   "slug": "schipluidenlaan-688",
   "stage": "option"
@@ -201,6 +193,10 @@
  },
  "13417033": {
   "slug": "duboisdomein-50-a41",
+  "stage": "available"
+ },
+ "13417643": {
+  "slug": "schipluidenlaan-638",
   "stage": "available"
  }
 }
