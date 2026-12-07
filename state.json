@@ -15,16 +15,8 @@
   "slug": "westzeedijk-501-e",
   "stage": "occupied"
  },
- "13220749": {
-  "slug": "machinekamerplein-32-310",
-  "stage": "occupied"
- },
  "13235710": {
   "slug": "westzeedijk-507-c",
-  "stage": "occupied"
- },
- "13239057": {
-  "slug": "machinekamerplein-32-305",
   "stage": "occupied"
  },
  "13284915": {
@@ -117,7 +109,7 @@
  },
  "13389258": {
   "slug": "machinekamerplein-32-043",
-  "stage": "available"
+  "stage": "option"
  },
  "13389259": {
   "slug": "machinekamerplein-32-121",
@@ -133,7 +125,7 @@
  },
  "13389262": {
   "slug": "machinekamerplein-32-031",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389263": {
   "slug": "machinekamerplein-32-124",
@@ -145,7 +137,7 @@
  },
  "13389265": {
   "slug": "machinekamerplein-32-082",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
@@ -153,7 +145,7 @@
  },
  "13389267": {
   "slug": "machinekamerplein-32-014",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13390786": {
   "slug": "bodestraat-499",
