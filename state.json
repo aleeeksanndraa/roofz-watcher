@@ -33,7 +33,7 @@
  },
  "13352860": {
   "slug": "panamalaan-341",
-  "stage": "occupied"
+  "stage": "option"
  },
  "13352861": {
   "slug": "panamalaan-179",
@@ -46,10 +46,6 @@
  "13358717": {
   "slug": "philitelaan-67-199",
   "stage": "available"
- },
- "13360941": {
-  "slug": "panamalaan-497",
-  "stage": "occupied"
  },
  "13366886": {
   "slug": "machinekamerplein-32-325",
