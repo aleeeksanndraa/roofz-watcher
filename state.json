@@ -33,7 +33,7 @@
  },
  "13352860": {
   "slug": "panamalaan-341",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352861": {
   "slug": "panamalaan-179",
@@ -93,7 +93,7 @@
  },
  "13389258": {
   "slug": "machinekamerplein-32-043",
-  "stage": "available"
+  "stage": "option"
  },
  "13389259": {
   "slug": "machinekamerplein-32-121",
@@ -101,7 +101,7 @@
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
-  "stage": "available"
+  "stage": "option"
  },
  "13389261": {
   "slug": "machinekamerplein-32-255",
@@ -169,7 +169,7 @@
  },
  "13417031": {
   "slug": "duboisdomein-50-e79",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13417032": {
   "slug": "duboisdomein-50-b05",
@@ -177,7 +177,7 @@
  },
  "13417033": {
   "slug": "duboisdomein-50-a41",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13417643": {
   "slug": "schipluidenlaan-638",
@@ -189,6 +189,14 @@
  },
  "13421364": {
   "slug": "duboisdomein-50-e78",
+  "stage": "option"
+ },
+ "13421676": {
+  "slug": "philitelaan-67-185",
+  "stage": "available"
+ },
+ "13421677": {
+  "slug": "philitelaan-67-118",
   "stage": "available"
  }
 }
