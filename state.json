@@ -117,7 +117,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "occupied"
+  "stage": "available"
  },
  "13389265": {
   "slug": "machinekamerplein-32-082",
@@ -197,6 +197,6 @@
  },
  "13421677": {
   "slug": "philitelaan-67-118",
-  "stage": "available"
+  "stage": "option"
  }
 }
