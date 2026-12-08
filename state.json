@@ -141,7 +141,7 @@
  },
  "13393223": {
   "slug": "schipluidenlaan-634",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13398082": {
   "slug": "philitelaan-67-30",
@@ -161,10 +161,6 @@
  },
  "13399301": {
   "slug": "philitelaan-67-26",
-  "stage": "occupied"
- },
- "13403642": {
-  "slug": "nieuwe-osdorpergracht-362-g",
   "stage": "occupied"
  },
  "13417031": {
