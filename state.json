@@ -21,11 +21,11 @@
  },
  "13284915": {
   "slug": "machinekamerplein-32-301",
-  "stage": "option"
+  "stage": "available"
  },
  "13352857": {
   "slug": "bodestraat-339",
-  "stage": "available"
+  "stage": "option"
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
@@ -133,7 +133,7 @@
  },
  "13392914": {
   "slug": "schipluidenlaan-688",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13392915": {
   "slug": "schipluidenlaan-690",
@@ -189,7 +189,7 @@
  },
  "13421364": {
   "slug": "duboisdomein-50-e78",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13421676": {
   "slug": "philitelaan-67-185",
