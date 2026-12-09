@@ -89,7 +89,7 @@
  },
  "13389261": {
   "slug": "machinekamerplein-32-255",
-  "stage": "available"
+  "stage": "option"
  },
  "13389263": {
   "slug": "machinekamerplein-32-124",
@@ -131,10 +131,6 @@
   "slug": "bodestraat-305",
   "stage": "available"
  },
- "13399301": {
-  "slug": "philitelaan-67-26",
-  "stage": "occupied"
- },
  "13417031": {
   "slug": "duboisdomein-50-e79",
   "stage": "occupied"
@@ -169,6 +165,10 @@
  },
  "13427284": {
   "slug": "brede-hilledijk-168-j",
+  "stage": "available"
+ },
+ "13427894": {
+  "slug": "philitelaan-67-46",
   "stage": "available"
  }
 }
