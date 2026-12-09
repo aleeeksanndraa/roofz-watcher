@@ -7,25 +7,17 @@
   "slug": "rotterdam-placeholder",
   "stage": "occupied"
  },
- "13109176": {
-  "slug": "heiman-dullaertplein-83",
-  "stage": "occupied"
- },
  "13117165": {
   "slug": "westzeedijk-501-e",
   "stage": "occupied"
  },
- "13235710": {
-  "slug": "westzeedijk-507-c",
-  "stage": "occupied"
- },
  "13284915": {
   "slug": "machinekamerplein-32-301",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13352857": {
   "slug": "bodestraat-339",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
