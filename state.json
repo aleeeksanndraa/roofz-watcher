@@ -51,10 +51,6 @@
   "slug": "brede-hilledijk-150-d",
   "stage": "option"
  },
- "13370379": {
-  "slug": "brede-hilledijk-106-a",
-  "stage": "occupied"
- },
  "13371898": {
   "slug": "machinekamerplein-32-211",
   "stage": "available"
@@ -170,5 +166,9 @@
  "13421677": {
   "slug": "philitelaan-67-118",
   "stage": "occupied"
+ },
+ "13427284": {
+  "slug": "brede-hilledijk-168-j",
+  "stage": "available"
  }
 }
