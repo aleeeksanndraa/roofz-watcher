@@ -25,7 +25,7 @@
  },
  "13355375": {
   "slug": "spaklerweg-14-f-4",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13358717": {
   "slug": "philitelaan-67-199",
@@ -37,7 +37,7 @@
  },
  "13370377": {
   "slug": "brede-hilledijk-102-r",
-  "stage": "option"
+  "stage": "available"
  },
  "13370378": {
   "slug": "brede-hilledijk-150-d",
@@ -77,7 +77,7 @@
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389261": {
   "slug": "machinekamerplein-32-255",
@@ -89,7 +89,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
@@ -162,5 +162,9 @@
  "13427894": {
   "slug": "philitelaan-67-46",
   "stage": "occupied"
+ },
+ "13431616": {
+  "slug": "brede-hilledijk-156-d",
+  "stage": "available"
  }
 }
