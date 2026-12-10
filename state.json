@@ -15,10 +15,6 @@
   "slug": "machinekamerplein-32-301",
   "stage": "occupied"
  },
- "13352857": {
-  "slug": "bodestraat-339",
-  "stage": "occupied"
- },
  "13352858": {
   "slug": "jan-van-galenstraat-500",
   "stage": "occupied"
@@ -85,7 +81,7 @@
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
-  "stage": "available"
+  "stage": "option"
  },
  "13389261": {
   "slug": "machinekamerplein-32-255",
@@ -109,7 +105,7 @@
  },
  "13392915": {
   "slug": "schipluidenlaan-690",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13393223": {
   "slug": "schipluidenlaan-634",
