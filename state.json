@@ -15,10 +15,6 @@
   "slug": "machinekamerplein-32-301",
   "stage": "occupied"
  },
- "13352858": {
-  "slug": "jan-van-galenstraat-500",
-  "stage": "occupied"
- },
  "13352860": {
   "slug": "panamalaan-341",
   "stage": "option"
@@ -93,7 +89,7 @@
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
-  "stage": "available"
+  "stage": "option"
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
