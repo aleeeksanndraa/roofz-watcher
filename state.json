@@ -119,17 +119,9 @@
   "slug": "bodestraat-305",
   "stage": "available"
  },
- "13417031": {
-  "slug": "duboisdomein-50-e79",
-  "stage": "occupied"
- },
- "13417032": {
-  "slug": "duboisdomein-50-b05",
-  "stage": "occupied"
- },
  "13417033": {
   "slug": "duboisdomein-50-a41",
-  "stage": "available"
+  "stage": "option"
  },
  "13417643": {
   "slug": "schipluidenlaan-638",
@@ -138,10 +130,6 @@
  "13417948": {
   "slug": "machinekamerplein-32-072",
   "stage": "available"
- },
- "13421364": {
-  "slug": "duboisdomein-50-e78",
-  "stage": "occupied"
  },
  "13421676": {
   "slug": "philitelaan-67-185",
