@@ -11,10 +11,6 @@
   "slug": "westzeedijk-501-e",
   "stage": "occupied"
  },
- "13284915": {
-  "slug": "machinekamerplein-32-301",
-  "stage": "occupied"
- },
  "13352860": {
   "slug": "panamalaan-341",
   "stage": "option"
@@ -37,7 +33,7 @@
  },
  "13370377": {
   "slug": "brede-hilledijk-102-r",
-  "stage": "available"
+  "stage": "option"
  },
  "13370378": {
   "slug": "brede-hilledijk-150-d",
