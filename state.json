@@ -85,11 +85,11 @@
  },
  "13389260": {
   "slug": "machinekamerplein-32-256",
-  "stage": "option"
+  "stage": "available"
  },
  "13389261": {
   "slug": "machinekamerplein-32-255",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389263": {
   "slug": "machinekamerplein-32-124",
@@ -101,7 +101,7 @@
  },
  "13389266": {
   "slug": "machinekamerplein-32-285",
-  "stage": "occupied"
+  "stage": "available"
  },
  "13392914": {
   "slug": "schipluidenlaan-688",
@@ -169,6 +169,6 @@
  },
  "13427894": {
   "slug": "philitelaan-67-46",
-  "stage": "option"
+  "stage": "occupied"
  }
 }
