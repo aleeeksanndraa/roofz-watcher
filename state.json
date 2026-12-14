@@ -97,7 +97,7 @@
  },
  "13398996": {
   "slug": "brede-hilledijk-146-l",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13398997": {
   "slug": "bodestraat-305",
@@ -121,6 +121,14 @@
  },
  "13431616": {
   "slug": "brede-hilledijk-156-d",
+  "stage": "available"
+ },
+ "13450331": {
+  "slug": "brede-hilledijk-154-k",
+  "stage": "available"
+ },
+ "13450332": {
+  "slug": "brede-hilledijk-172-f",
   "stage": "available"
  }
 }
