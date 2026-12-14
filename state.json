@@ -35,10 +35,6 @@
   "slug": "brede-hilledijk-102-r",
   "stage": "available"
  },
- "13370378": {
-  "slug": "brede-hilledijk-150-d",
-  "stage": "option"
- },
  "13371898": {
   "slug": "machinekamerplein-32-211",
   "stage": "available"
@@ -113,7 +109,7 @@
  },
  "13417033": {
   "slug": "duboisdomein-50-a41",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13417643": {
   "slug": "schipluidenlaan-638",
