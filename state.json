@@ -25,7 +25,7 @@
  },
  "13358717": {
   "slug": "philitelaan-67-199",
-  "stage": "option"
+  "stage": "available"
  },
  "13366886": {
   "slug": "machinekamerplein-32-325",
@@ -61,7 +61,7 @@
  },
  "13389258": {
   "slug": "machinekamerplein-32-043",
-  "stage": "option"
+  "stage": "available"
  },
  "13389259": {
   "slug": "machinekamerplein-32-121",
@@ -69,10 +69,6 @@
  },
  "13389263": {
   "slug": "machinekamerplein-32-124",
-  "stage": "occupied"
- },
- "13389264": {
-  "slug": "heiman-dullaertplein-156",
   "stage": "occupied"
  },
  "13389266": {
@@ -85,7 +81,7 @@
  },
  "13392915": {
   "slug": "schipluidenlaan-690",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13393223": {
   "slug": "schipluidenlaan-634",
