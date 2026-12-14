@@ -71,13 +71,9 @@
   "slug": "machinekamerplein-32-121",
   "stage": "available"
  },
- "13389261": {
-  "slug": "machinekamerplein-32-255",
-  "stage": "occupied"
- },
  "13389263": {
   "slug": "machinekamerplein-32-124",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389264": {
   "slug": "heiman-dullaertplein-156",
@@ -125,7 +121,7 @@
  },
  "13417948": {
   "slug": "machinekamerplein-32-072",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13427284": {
   "slug": "brede-hilledijk-168-j",
