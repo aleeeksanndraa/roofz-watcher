@@ -29,7 +29,7 @@
  },
  "13366886": {
   "slug": "machinekamerplein-32-325",
-  "stage": "available"
+  "stage": "option"
  },
  "13370377": {
   "slug": "brede-hilledijk-102-r",
@@ -45,7 +45,7 @@
  },
  "13371900": {
   "slug": "machinekamerplein-32-100",
-  "stage": "available"
+  "stage": "occupied"
  },
  "13385046": {
   "slug": "bodestraat-369",
@@ -85,7 +85,7 @@
  },
  "13398082": {
   "slug": "philitelaan-67-30",
-  "stage": "available"
+  "stage": "option"
  },
  "13398995": {
   "slug": "brede-hilledijk-124-j",
@@ -126,5 +126,9 @@
  "13450332": {
   "slug": "brede-hilledijk-172-f",
   "stage": "option"
+ },
+ "13454047": {
+  "slug": "philitelaan-67-200",
+  "stage": "available"
  }
 }
