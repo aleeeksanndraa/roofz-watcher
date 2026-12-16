@@ -37,7 +37,7 @@
  },
  "13371898": {
   "slug": "machinekamerplein-32-211",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13371899": {
   "slug": "machinekamerplein-32-231",
@@ -66,10 +66,6 @@
  "13389259": {
   "slug": "machinekamerplein-32-121",
   "stage": "available"
- },
- "13389263": {
-  "slug": "machinekamerplein-32-124",
-  "stage": "occupied"
  },
  "13392914": {
   "slug": "schipluidenlaan-688",
