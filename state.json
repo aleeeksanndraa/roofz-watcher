@@ -83,10 +83,6 @@
   "slug": "philitelaan-67-30",
   "stage": "option"
  },
- "13398995": {
-  "slug": "brede-hilledijk-124-j",
-  "stage": "option"
- },
  "13398996": {
   "slug": "brede-hilledijk-146-l",
   "stage": "occupied"
@@ -125,6 +121,26 @@
  },
  "13455560": {
   "slug": "jan-van-galenstraat-514",
+  "stage": "available"
+ },
+ "13458958": {
+  "slug": "duboisdomein-50-c02",
+  "stage": "available"
+ },
+ "13458959": {
+  "slug": "duboisdomein-50-b31",
+  "stage": "available"
+ },
+ "13458960": {
+  "slug": "duboisdomein-50-a63",
+  "stage": "available"
+ },
+ "13458961": {
+  "slug": "duboisdomein-50-a41",
+  "stage": "available"
+ },
+ "13458962": {
+  "slug": "duboisdomein-50-d103",
   "stage": "available"
  }
 }
