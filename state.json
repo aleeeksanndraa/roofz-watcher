@@ -35,10 +35,6 @@
   "slug": "machinekamerplein-32-231",
   "stage": "available"
  },
- "13371900": {
-  "slug": "machinekamerplein-32-100",
-  "stage": "occupied"
- },
  "13385046": {
   "slug": "bodestraat-369",
   "stage": "available"
@@ -121,7 +117,7 @@
  },
  "13458962": {
   "slug": "duboisdomein-50-d103",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13459570": {
   "slug": "machinekamerplein-32-161",
