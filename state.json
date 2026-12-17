@@ -17,7 +17,7 @@
  },
  "13352861": {
   "slug": "panamalaan-179",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13355375": {
   "slug": "spaklerweg-14-f-4",
@@ -49,7 +49,7 @@
  },
  "13388643": {
   "slug": "schipluidenlaan-756",
-  "stage": "option"
+  "stage": "occupied"
  },
  "13389258": {
   "slug": "machinekamerplein-32-043",
@@ -129,6 +129,10 @@
  },
  "13459571": {
   "slug": "nieuwe-osdorpergracht-390-u",
+  "stage": "available"
+ },
+ "13463245": {
+  "slug": "nieuwe-osdorpergracht-390-g",
   "stage": "available"
  }
 }
