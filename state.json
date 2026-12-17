@@ -23,10 +23,6 @@
   "slug": "spaklerweg-14-f-4",
   "stage": "option"
  },
- "13358717": {
-  "slug": "philitelaan-67-199",
-  "stage": "occupied"
- },
  "13366886": {
   "slug": "machinekamerplein-32-325",
   "stage": "occupied"
@@ -75,10 +71,6 @@
   "slug": "schipluidenlaan-634",
   "stage": "occupied"
  },
- "13398082": {
-  "slug": "philitelaan-67-30",
-  "stage": "occupied"
- },
  "13398997": {
   "slug": "bodestraat-305",
   "stage": "available"
@@ -125,11 +117,11 @@
  },
  "13458961": {
   "slug": "duboisdomein-50-a41",
-  "stage": "available"
+  "stage": "option"
  },
  "13458962": {
   "slug": "duboisdomein-50-d103",
-  "stage": "available"
+  "stage": "option"
  },
  "13459570": {
   "slug": "machinekamerplein-32-161",
