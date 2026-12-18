@@ -51,24 +51,8 @@
   "slug": "machinekamerplein-32-121",
   "stage": "available"
  },
- "13392914": {
-  "slug": "schipluidenlaan-688",
-  "stage": "occupied"
- },
- "13392915": {
-  "slug": "schipluidenlaan-690",
-  "stage": "occupied"
- },
- "13393223": {
-  "slug": "schipluidenlaan-634",
-  "stage": "occupied"
- },
  "13398997": {
   "slug": "bodestraat-305",
-  "stage": "available"
- },
- "13417643": {
-  "slug": "schipluidenlaan-638",
   "stage": "occupied"
  },
  "13417948": {
@@ -78,10 +62,6 @@
  "13427284": {
   "slug": "brede-hilledijk-168-j",
   "stage": "option"
- },
- "13431616": {
-  "slug": "brede-hilledijk-156-d",
-  "stage": "occupied"
  },
  "13450331": {
   "slug": "brede-hilledijk-154-k",
@@ -101,7 +81,7 @@
  },
  "13458960": {
   "slug": "duboisdomein-50-a63",
-  "stage": "option"
+  "stage": "available"
  },
  "13458961": {
   "slug": "duboisdomein-50-a41",
